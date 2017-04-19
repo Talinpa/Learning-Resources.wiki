@@ -4,3 +4,19 @@ Nguồn tài liệu học tập
 
 # HTML & CSS 
 * Học HTML và CSS từ đầu https://www.codecademy.com/learn/web
+* Học HTML với w3shool (thân thiện, dễ hiểu) https://www.w3schools.com/html/default.asp
+* Học CSS với w3school (thân thiện, dễ hiểu) https://www.w3schools.com/css/default.asp
+
+# Nguồn học JavaScript 
+* Học JavaScript với w3school (thân thiện, dễ hiểu) https://www.w3schools.com/js/default.asp
+* Nguồn (links) từ code.org https://code.org/educate/csp/unit3/learningresources
+
+# Nguồn học chung 
+* https://code.org/
+* Computer Science Fundamental (mọi lứa tuổi) https://studio.code.org/
+** Học lập trình với applab (khuyện nghị 13+ tuổi trở lên) https://code.org/educate/applab
+
+# Example/Apps/Demo/Games bằng HTML(5) và JavaScript 
+* HTML5 demos: http://corehtml5canvas.com/code-live/
+* https://www.w3schools.com/graphics/game_intro.asp
+* 
