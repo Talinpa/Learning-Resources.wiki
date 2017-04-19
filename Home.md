@@ -14,7 +14,7 @@ Nguồn tài liệu học tập
 # Nguồn học chung 
 * https://code.org/
 * Computer Science Fundamental (mọi lứa tuổi) https://studio.code.org/
-** Học lập trình với applab (khuyện nghị 13+ tuổi trở lên) https://code.org/educate/applab
+* Học lập trình với applab (khuyện nghị 13+ tuổi trở lên) https://code.org/educate/applab
 
 # Example/Apps/Demo/Games bằng HTML(5) và JavaScript 
 * HTML5 demos: http://corehtml5canvas.com/code-live/
