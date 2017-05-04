@@ -19,4 +19,9 @@ Nguồn tài liệu học tập
 # Example/Apps/Demo/Games bằng HTML(5) và JavaScript 
 * HTML5 demos: http://corehtml5canvas.com/code-live/
 * https://www.w3schools.com/graphics/game_intro.asp
-* 
+
+# Cách học 
+* Tự học
+* Học cùng phụ huynh
+* Học cùng bạn bè
+* Trao đổi thảo luận cùng bạn bè và mentors trong nhóm học tập (https://www.facebook.com/groups/1901604363452954/ )
