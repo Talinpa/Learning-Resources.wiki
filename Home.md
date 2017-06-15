@@ -30,3 +30,4 @@ Nguồn tài liệu học tập
 * Typing: Gõ 10 ngón, tốc độ tối thiểu 60 WPM (Word per minute) (tiếng Anh) 
 * Đọc, hiểu tiếng Anh kỹ thuật
 * Viết, trình bày rõ ràng tiếng Việt 
+* Search/tìm kiếm thông tin với Google (từ khoá tiếng Anh)
