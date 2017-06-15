@@ -25,3 +25,8 @@ Nguồn tài liệu học tập
 * Học cùng phụ huynh
 * Học cùng bạn bè
 * Trao đổi thảo luận cùng bạn bè và mentors trong nhóm học tập (https://www.facebook.com/groups/1901604363452954/ )
+
+# Kỹ năng chung
+* Typing: Gõ 10 ngón, tốc độ tối thiểu 60 WPM (Word per minute) (tiếng Anh) 
+* Đọc, hiểu tiếng Anh kỹ thuật
+* Viết, trình bày rõ ràng tiếng Việt 
