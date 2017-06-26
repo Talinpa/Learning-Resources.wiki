@@ -31,3 +31,10 @@ Nguồn tài liệu học tập
 * Đọc, hiểu tiếng Anh kỹ thuật
 * Viết, trình bày rõ ràng tiếng Việt 
 * Search/tìm kiếm thông tin với Google (từ khoá tiếng Anh)
+
+# Công cụ 
+
+* Chụp màn hình: greenshot (Windows), Skitch (Mac)
+* Quay phim màn hình: camtasia, camstudio
+* Trình chiếu/bảo vệ: Google Slides
+* Text editor/IDE: Sublime
