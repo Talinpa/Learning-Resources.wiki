@@ -48,3 +48,5 @@ Nguồn tài liệu học tập
 # Cách đặt câu hỏi
 
 * How to ask smart questions http://www.catb.org/esr/faqs/smart-questions.html
+* Asking questions in open source world https://opensource.com/life/15/3/five-ways-answer-questions-open-source-way
+* How to Report Bugs Effectively https://www.chiark.greenend.org.uk/~sgtatham/bugs.html
