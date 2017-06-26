@@ -38,3 +38,13 @@ Nguồn tài liệu học tập
 * Quay phim màn hình: camtasia, camstudio
 * Trình chiếu/bảo vệ: Google Slides
 * Text editor/IDE: Sublime
+
+# Nguồn học và hỏi
+
+* stackoverflow
+* CLB Code dạo FB group https://www.facebook.com/groups/1901604363452954
+* Tự google 
+
+# Cách đặt câu hỏi
+
+* How to ask smart questions http://www.catb.org/esr/faqs/smart-questions.html
