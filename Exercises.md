@@ -6,6 +6,13 @@
 
 Hãy viết một chương trình sinh ra 6 số có 2 chữ số hỗ trợ người chơi Vietlot.
 
+Ví dụ:
+
+Input: <không>
+Output: 23, 67, 36, 71, 68, 22 (sáu số có 2 chữ số).
+
+Mua/chơi thử Vietlot là biết bài toán ngay.
+
 Tham khảo: https://www.w3schools.com/js/js_random.asp
 
 ## Kiểm tra năm nhuận
