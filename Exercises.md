@@ -1,4 +1,10 @@
-# Bài tập HTML (TBD)
+# Bài tập HTML 
+
+## Tạo một trang HTML làm blog giới thiệu bản thân
+
+## ...
+
+## ...
 
 # Bài tập JavaScript 
 
