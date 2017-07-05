@@ -8,8 +8,8 @@ Hãy viết một chương trình sinh ra 6 số có 2 chữ số hỗ trợ ng�
 
 Ví dụ:
 
-Input: <không>
-Output: 23, 67, 36, 71, 68, 22 (sáu số có 2 chữ số).
+* Input: <không>
+* Output: 23, 67, 36, 71, 68, 22 (sáu số có 2 chữ số).
 
 Mua/chơi thử Vietlot là biết bài toán ngay.
 
