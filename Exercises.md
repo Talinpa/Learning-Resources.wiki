@@ -2,5 +2,46 @@
 
 # Bài tập JavaScript 
 
-## Bài 1
+## Vietlot generator 
 
+Hãy viết một chương trình sinh ra 6 số có 2 chữ số hỗ trợ người chơi Vietlot.
+
+Tham khảo: https://www.w3schools.com/js/js_random.asp
+
+## Kiểm tra năm nhuận
+
+Hãy viết chương trình/hàm kiểm tra xem một năm có phải năm nhuận hay không.
+
+Ví dụ về Input: 2000, 2017
+Ví dụ về Output: 2000 là năm nhuận, 2017 không phải năm nhuận
+
+## Box demo cơ bản (va chạm)
+
+(Ví dụ số 1)
+Hãy sửa ví dụ sau sao cho khi cube rơi xuống thì biến mất sau 5s.
+Cube ở trên tự động dồn xuống khi cube cũ biến mất.
+
+http://heikobehrens.net/misc/box2d.js/examples/
+
+## Box demo 2 (va chạm)
+
+(Ví dụ số 1)
+Hãy sửa ví dụ sau sao cho khi cube rơi xuống thì một số biến mất một cách ngẫu nhiên sau 5s.
+Cube ở trên tự động dồn xuống khi cube cũ biến mất.
+
+http://heikobehrens.net/misc/box2d.js/examples/
+
+## Box demo 3 (con lắc)
+
+Sửa ví dụ con lắc sao khi xét thêm yếu tố lực cản của gió.
+Học viên tự tìm hiểu và đưa ra thông số lực cản của gió.
+
+http://heikobehrens.net/misc/box2d.js/examples/
+
+## Countdown 
+
+Hãy thêm nút "Pause" (tạm dừng) cho countdown clock.
+Khi nhấn vào nút pause lần thứ 1 thì clock dừng, nhất thêm một lần thì clock chạy tiếp, nhấn thêm một lần nữa thì clock dừng... (toggle)
+
+Tham khảo:
+https://phasergames.com/phaser-timer-basics-tutorial/
