@@ -2,7 +2,7 @@
 
 Tài liệu này liệt kê một số kỹ năng cần thiết đối với các học viên Câu lạc bộ Code dạo Talinpa.
 
-# Gõ máy tính
+# Gõ máy tính nhanh 
 
 Mục đích: Gõ với tốc độ tối thiểu 60 words per seconds và độ chính xác 96% cho tiếng Việt và tiếng Anh 
 
@@ -10,18 +10,18 @@ Tài liệu tham khảo:
 
 * http://play.typeracer.com/
 
-# Tiếng Anh 
+# Tiếng Anh IT tốt
 
 Tiếng Anh kỹ thuật/IT là điều kiện cần để học IT 
 Học hàng ngày, đọc nhiều 
 
-# Khả năng viết 
+# Viết trong sáng, dễ hiểu 
 
 Viết dễ hiểu, ngắn gọn.
 
 Xem: https://www.slideshare.net/vuhung16plus/ky-nang-soan-thao-van-ban-54109790
 
-# Soạn thảo văn bản 
+# Dùng công cụ soạn thảo văn bản 
 
 Xem https://www.slideshare.net/vuhung16plus/ky-nang-soan-thao-van-ban-54109790
 
@@ -29,16 +29,16 @@ Xem https://www.slideshare.net/vuhung16plus/ky-nang-soan-thao-van-ban-54109790
 
 Xem http://www.catb.org/esr/faqs/smart-questions.html
 
-# Report/file bugs 
+# Report/file bugs ai cũng hiểu
 
 Xem https://www.chiark.greenend.org.uk/~sgtatham/bugs.html
 
-# Vật lý
+# Kiến thức vật lý lớp 7 trở lên 
 
 Hiểu cơ bản về mô hình vật lý 2 chiều, vận tốc, gia tốc, trọng lực...
 để có thể làm game và làm việc với box2d
 
-# Định danh online 
+# Định danh bản thân online 
 
 Cần có các loại tài khoản sau
 
@@ -47,15 +47,15 @@ Cần có các loại tài khoản sau
 * Facebook
 * Linkedin 
 
-# Markdown
+# Dùng Markdown cơ bản cho github wiki
 
 Markdown là ngôn ngữ dùng trong github để soạn tài liệu (giống như tài liệu này)
 
-# Khả năng trình bày 
+# Khả năng trình bày và thuyết trình 
 
 Để bảo vệ bài tập vào buổi cuối 
 
-# Khả năng soạn slide
+# Khả năng soạn slide cho buổi bảo vệ cuối
 
 (Nếu có thể, để bảo vệ).
 
