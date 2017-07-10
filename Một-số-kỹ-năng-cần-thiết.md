@@ -61,3 +61,11 @@ Markdown là ngôn ngữ dùng trong github để soạn tài liệu (giống nh
 
 Xem mẫu https://docs.google.com/presentation/d/1lu7p4a1Sj-WeH8bxB0WrVlunf8HRpFBTcP-TCNHZwuY/edit#slide=id.p
 
+# Lên kế hoạch và quản lý kế hoạch
+
+Lúc nào, làm cái gì, bao giờ dự kiến hoàn thành 
+
+# Không mắc bệnh "học sinh"
+
+Bệnh học sinh = Student syndrome = Nước đến chân mới nhảy.
+Ví dụ: Deadline bài tập về nhà là thứ 6 thì đến thứ 5 mới xem, còn trước đó đi chơi. 
