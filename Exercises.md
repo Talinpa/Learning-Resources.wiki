@@ -30,6 +30,17 @@ Hãy viết chương trình/hàm kiểm tra xem một năm có phải năm nhu�
 Ví dụ về Input: 2000, 2017
 Ví dụ về Output: 2000 là năm nhuận, 2017 không phải năm nhuận
 
+## Lập trình máy tính cầm tay đơn giản
+
+Lập trình máy tính cá nhân đơn giản
+
+* Cộng, trừ nhân chia được
+* Hỗ trợ chữ số sau dấu phảy
+* Kiểm tra tràn số màn hình hiển thị
+* Không cần hỗ trợ dấu ngoặc (ví dụ 2 x (3 + 4))
+
+![simple calculator](https://lh6.ggpht.com/942KbwPIon7xQet0Qv5F0Orj70Ob3zlGq48NWbWQgx1RkE7MXJ_5Arz5tEclNiRMwYK3=w300)
+
 ## Box demo cơ bản (va chạm)
 
 (Ví dụ số 1)
