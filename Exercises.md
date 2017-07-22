@@ -37,7 +37,7 @@ Lập trình máy tính cá nhân đơn giản
 ## Chess clock 
 
 Yêu cầu bài tập 
-* Mô phỏng đồng đồ máy tính. 
+* Mô phỏng đồng đồ cờ với thời gian cố định 5:00 phút, không cộng giờ
 * Hãy mô tả những chức năng chính
 * Hãy mô tả chức năng chính ở dạng use cases
 * Hãy mô tả chức năng chính ở dạng user stories 
