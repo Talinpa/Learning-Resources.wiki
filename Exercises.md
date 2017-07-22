@@ -36,13 +36,16 @@ Lập trình máy tính cá nhân đơn giản
 
 ## Chess clock 
 
+Yêu cầu bài tập 
 * Mô phỏng đồng đồ máy tính. 
 * Hãy mô tả những chức năng chính
 * Hãy mô tả chức năng chính ở dạng use cases
 * Hãy mô tả chức năng chính ở dạng user stories 
 
+### Ví dụ minh hoạ 
 ![chess clock ](http://d1lalstwiwz2br.cloudfront.net/images_users/tiny_mce/5xadrezmemoria7/phpGemZZ2.jpeg)
 
+### Tham khảo 
 Tham khảo yêu cầu: Search "Chess Clock" trên App Store hay CH Play
 Tham khảo: https://en.wikipedia.org/wiki/Chess_clock
 
