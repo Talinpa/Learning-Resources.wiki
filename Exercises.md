@@ -34,6 +34,13 @@ Ví dụ về Output: 2000 là năm nhuận, 2017 không phải năm nhuận
 
 Lập trình máy tính cá nhân đơn giản
 
+* Cộng, trừ nhân chia được
+* Hỗ trợ chữ số sau dấu phảy
+* Kiểm tra tràn số màn hình hiển thị
+* Không cần hỗ trợ dấu ngoặc (ví dụ 2 x (3 + 4))
+
+![simple calculator](https://lh6.ggpht.com/942KbwPIon7xQet0Qv5F0Orj70Ob3zlGq48NWbWQgx1RkE7MXJ_5Arz5tEclNiRMwYK3=w300)
+
 ## Chess clock 
 
 Yêu cầu bài tập 
@@ -49,12 +56,6 @@ Yêu cầu bài tập
 Tham khảo yêu cầu: Search "Chess Clock" trên App Store hay CH Play
 Tham khảo: https://en.wikipedia.org/wiki/Chess_clock
 
-* Cộng, trừ nhân chia được
-* Hỗ trợ chữ số sau dấu phảy
-* Kiểm tra tràn số màn hình hiển thị
-* Không cần hỗ trợ dấu ngoặc (ví dụ 2 x (3 + 4))
-
-![simple calculator](https://lh6.ggpht.com/942KbwPIon7xQet0Qv5F0Orj70Ob3zlGq48NWbWQgx1RkE7MXJ_5Arz5tEclNiRMwYK3=w300)
 
 ## Box demo cơ bản (va chạm)
 
