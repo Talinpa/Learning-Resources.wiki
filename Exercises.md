@@ -34,6 +34,18 @@ Ví dụ về Output: 2000 là năm nhuận, 2017 không phải năm nhuận
 
 Lập trình máy tính cá nhân đơn giản
 
+## Chess clock 
+
+* Mô phỏng đồng đồ máy tính. 
+* Hãy mô tả những chức năng chính
+* Hãy mô tả chức năng chính ở dạng use cases
+* Hãy mô tả chức năng chính ở dạng user stories 
+
+![chess clock ](http://d1lalstwiwz2br.cloudfront.net/images_users/tiny_mce/5xadrezmemoria7/phpGemZZ2.jpeg)
+
+Tham khảo yêu cầu: Search "Chess Clock" trên App Store hay CH Play
+Tham khảo: https://en.wikipedia.org/wiki/Chess_clock
+
 * Cộng, trừ nhân chia được
 * Hỗ trợ chữ số sau dấu phảy
 * Kiểm tra tràn số màn hình hiển thị
