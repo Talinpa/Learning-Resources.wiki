@@ -35,6 +35,7 @@ Nguồn tài liệu học tập
 
 # Công cụ 
 
+* Chrome Developer Tool
 * Chụp màn hình: greenshot (Windows), Skitch (Mac)
 * Quay phim màn hình: camtasia, camstudio
 * Trình chiếu/bảo vệ: Google Slides
