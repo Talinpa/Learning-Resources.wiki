@@ -10,6 +10,11 @@ Tài liệu tham khảo:
 
 * http://play.typeracer.com/
 
+# Đồ hoạ
+
+* Chỉnh sửa cơ bản (crop, sửa màu, sửa size, thêm chữ, tẩy rác...)
+* Công cụ: Photoshop, gym, www.getpaint.net
+
 # Tiếng Anh IT tốt
 
 Tiếng Anh kỹ thuật/IT là điều kiện cần để học IT 
