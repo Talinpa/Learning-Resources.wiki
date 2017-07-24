@@ -20,6 +20,11 @@ Tài liệu tham khảo:
 Tiếng Anh kỹ thuật/IT là điều kiện cần để học IT 
 Học hàng ngày, đọc nhiều 
 
+# Google is your friend
+
+* Tự search được bằng google (trước khi đi hỏi)
+* Tự biết tìm từ khóa chính xác để search 
+
 # Viết trong sáng, dễ hiểu 
 
 Viết dễ hiểu, ngắn gọn.
