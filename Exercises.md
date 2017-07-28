@@ -88,3 +88,13 @@ Khi nhấn vào nút pause lần thứ 1 thì clock dừng, nhất thêm một l
 
 Tham khảo:
 https://phasergames.com/phaser-timer-basics-tutorial/
+
+## Game chiếc nón kỳ diệu
+
+Dựa vào ví dụ về làm đồng hồ nhưng thay vì chạy theo date thì ta cho 1 button để truyền vào hàm random():
+https://www.w3schools.com/graphics/canvas_clock_hands.asp
+
+## Game Flappy bird
+
+https://www.w3schools.com/graphics/tryit.asp?filename=trygame_default_gravity
+Có thể sửa theo hướng thêm đồ họa. Tự động chơi, hoặc thêm nút bắn để di chuyển xuyên tường. Thay hình ảnh cho đẹp
