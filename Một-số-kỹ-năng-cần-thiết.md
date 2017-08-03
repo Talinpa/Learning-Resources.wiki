@@ -79,3 +79,12 @@ Lúc nào, làm cái gì, bao giờ dự kiến hoàn thành
 
 Bệnh học sinh = Student syndrome = Nước đến chân mới nhảy.
 Ví dụ: Deadline bài tập về nhà là thứ 6 thì đến thứ 5 mới xem, còn trước đó đi chơi. 
+
+# Đạo đức nghề nghiệp (lập trình viên)
+
+* Khi copy, phải cite nguồn
+* Base trên code của người khác: phải ghi rõ
+* Code nào của mình, code nào của người khác: phải ghi rõ 
+
+Ref. https://en.wikipedia.org/wiki/Programming_ethics
+Ref. Triết lý nguồn mở https://en.wikipedia.org/wiki/GNU_General_Public_License
