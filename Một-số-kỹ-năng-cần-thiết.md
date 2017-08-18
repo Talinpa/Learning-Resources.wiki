@@ -75,6 +75,11 @@ Xem mẫu https://docs.google.com/presentation/d/1lu7p4a1Sj-WeH8bxB0WrVlunf8HRpF
 
 Lúc nào, làm cái gì, bao giờ dự kiến hoàn thành 
 
+
+# Kỹ năng test phần mềm, dành cho developer
+
+https://docs.google.com/presentation/d/1HoH7iJgIw1Q7FeMo8QETLKEMPNZ9M1lCEa0MZ7LMuBw/edit
+
 # Không mắc bệnh "học sinh"
 
 Bệnh học sinh = Student syndrome = Nước đến chân mới nhảy.
